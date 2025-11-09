@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sigh in/login</title>
+</head>
+<style>
+
+body {
+  background: linear-gradient(135deg, #74ebd5, #9face6);
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login {
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+  width: 300px;
+  text-align: center;
+}
+
+.login label {
+  font-weight: bold;
+  color: #333;
+}
+
+.login input {
+  width: 90%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.login input:focus {
+  border-color: #16dceb;
+  box-shadow: 0 0 5px #2ce70f;
+}
+
+button {
+  background-color: #0bec56;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+}
+
+button:hover {
+  background-color: #5848e3;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+</style>
+<body>
+    <div class="login">
+    <label>Enter Yout name:</label>
+    <input type="text" id="name" placeholder="Enter name"><br><br>
+    <label>Enter mobail No:</label>
+    <input type="number" id="number" placeholder="ph no"><br><br>
+    <label>password:</label>
+    <input type="password" id="password"><br><br>
+    <button id="login" onclick="l()"><a href="index.html">login</button>
+    </div>
+    <script>
+        function l(){
+            alert("login successfully");
+        }
+    </script>
+</body>
+</html>
